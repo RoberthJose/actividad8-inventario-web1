@@ -1,0 +1,33 @@
+<div class="row mb-3">
+  <div class="col">
+    <input id="nombre" class="form-control" placeholder="Nombre">
+  </div>
+  <div class="col">
+    <input id="categoria" class="form-control" placeholder="Categoría">
+  </div>
+  <div class="col">
+    <input id="stock" type="number" class="form-control" placeholder="Stock">
+  </div>
+  <div class="col">
+    <input id="precio" type="number" class="form-control" placeholder="Precio">
+  </div>
+  <div class="col">
+    <button class="btn btn-primary w-100" onclick="crearProducto()">
+      Guardar
+    </button>
+  </div>
+</div>
+
+<table class="table table-bordered">
+  <thead class="table-dark">
+    <tr>
+      <th>ID</th>
+      <th>Nombre</th>
+      <th>Categoría</th>
+      <th>Stock</th>
+      <th>Precio</th>
+      <th>Acciones</th>
+    </tr>
+  </thead>
+  <tbody id="tabla"></tbody>
+</table>
